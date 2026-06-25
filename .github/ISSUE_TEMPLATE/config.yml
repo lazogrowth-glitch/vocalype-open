@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/akremziani/vocalype-open/security/policy
+    about: Do not open public issues for vulnerabilities or private data exposure.
+  - name: Vocalype website
+    url: https://vocalype.com
+    about: Product information and public website.
