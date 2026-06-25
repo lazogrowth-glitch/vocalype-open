@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest a public workflow or integration improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow
+      description: What workflow should Vocalype support better?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What pain does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Related tools
+      placeholder: CRM, ATS, email, calendar, browser, etc.
